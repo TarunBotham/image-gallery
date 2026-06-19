@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ART Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hero">
+    <h1>ART</h1>
+    <div class="hero-line"></div>
+    <p>Fragments of memories, moments &amp; meaning.</p>
+</div>
+
+<nav class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="Concept Art">Concept Art</button>
+    <button class="filter-btn" data-filter="Memory Study">Memory Study</button>
+    <button class="filter-btn" data-filter="Poster Design">Poster Design</button>
+    <button class="filter-btn" data-filter="Pop Art">Pop Art</button>
+    <button class="filter-btn" data-filter="Editorial Art">Editorial Art</button>
+    <button class="filter-btn" data-filter="Vintage Collection">Vintage Collection</button>
+    <button class="filter-btn" data-filter="Landscape Art">Landscape Art</button>
+    <button class="filter-btn" data-filter="Portrait Art">Portrait Art</button>
+</nav>
+
+<div class="img-gallery" id="gallery">
+
+    <div class="card" data-category="Concept Art">
+        <img src="images/img2.jpg" alt="Pavitra Paapi">
+        <div class="overlay">
+            <h3>Pavitra Paapi</h3>
+            <span>Digital Poster Art</span>
+        </div>
+    </div>
+
+    <div class="card" data-category="Memory Study">
+        <img src="images/img3.jpg" alt="Golden Memories">
+        <div class="overlay">
+            <h3>Golden Memories</h3>
+            <span>Photo Collage</span>
+        </div>
+    </div>
+
+    <div class="card" data-category="Poster Design">
+        <img src="images/img4.jpg" alt="Lust">
+        <div class="overlay">
+            <h3>Lust</h3>
+            <span>Typography Art</span>
+        </div>
+    </div>
+
+    <div class="card" data-category="Pop Art">
+        <img src="images/img5.jpg" alt="Diet Coke">
+        <div class="overlay">
+            <h3>Diet Coke</h3>
+            <span>Pop Art</span>
+        </div>
+    </div>
+
+    <div class="card" data-category="Editorial Art">
+        <img src="images/img6.jpg" alt="After Tax">
+        <div class="overlay">
+            <h3>After Tax</h3>
+            <span>Editorial Art</span>
+        </div>
+    </div>
+
+    <div class="card" data-category="Vintage Collection">
+        <img src="images/img7.jpg" alt="Dil">
+        <div class="overlay">
+            <h3>Dil</h3>
+            <span>Vintage Poster</span>
+        </div>
+    </div>
+
+    <div class="card" data-category="Landscape Art">
+        <img src="images/img8.jpg" alt="50 Paise">
+        <div class="overlay">
+            <h3>50 Paise</h3>
+            <span>Illustration</span>
+        </div>
+    </div>
+
+    <div class="card" data-category="Portrait Art">
+        <img src="images/img9.jpg" alt="Identity">
+        <div class="overlay">
+            <h3>Identity</h3>
+            <span>Concept Art</span>
+        </div>
+    </div>
+
+</div>
+
+<div class="viewer" id="viewer">
+    <button class="back-btn" id="closeViewer">← Back to Gallery</button>
+    <div class="viewer-container">
+        <div class="viewer-image">
+            <img id="viewerImg" src="" alt="">
+        </div>
+        <div class="viewer-info">
+            <h2 id="viewerTitle"></h2>
+            <p id="viewerDesc"></p>
+            <div class="meta">
+                <p><strong>Medium:</strong> <span id="viewerMedium"></span></p>
+                <p><strong>Category:</strong> <span id="viewerCategory"></span></p>
+            </div>
+            <div class="viewer-nav">
+                <button id="prevArt">← Previous</button>
+                <button id="nextArt">Next →</button>
+            </div>
+            <div class="viewer-thumbs" id="viewerThumbs"></div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>"Art doesn't always ask to be understood; sometimes it only asks to be felt."</p>
+    <span>— Created by Tarun Botham</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
